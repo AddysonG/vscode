@@ -1,0 +1,8 @@
+*
+
+!.gitignore
+!README.md
+!settings.json
+!keybindings.json
+!snippets/
+!tasks.json
