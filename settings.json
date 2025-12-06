@@ -1,0 +1,60 @@
+{
+    "editor.cursorBlinking": "solid",
+    "editor.fontFamily": "'JetBrainsMono Nerd Font', Consolas, 'Courier New', monospace",
+    "workbench.colorTheme": "Catppuccin Mocha",
+    "catppuccin.accentColor": "blue",
+    "security.workspace.trust.enabled": false,
+    "editor.lineNumbers": "relative",
+    "breadcrumbs.enabled": false,
+    "workbench.editor.pinnedTabSizing": "compact",
+    "window.density.editorTabHeight": "compact",
+    "window.menuBarVisibility": "compact",
+    "catppuccin.workbenchMode": "flat",
+    "workbench.activityBar.location": "bottom",
+    "editor.rulers": [80],
+    "vim.easymotion": false,
+    "vim.highlightedyank.enable": true,
+    "vim.highlightedyank.color": "rgba(127, 132, 156, 0.3)",
+    "vim.hlsearch": true,
+    "vim.leader": " ",
+    "vim.timeout": 90000,
+    "vim.handleKeys": {
+        "<C-f>": false,
+    },
+    "vim.normalModeKeyBindingsNonRecursive": [
+        {
+            "before": ["K"],
+            "commands": ["editor.action.showHover"]
+        },
+        {
+            "before": ["<leader>", "y"],
+            "after": ["\"", "+", "y"]
+        },
+        {
+            "before": ["<leader>", "p"],
+            "after": ["\"", "+", "p"]
+        },
+    ],
+    "vim.visualModeKeyBindingsNonRecursive": [
+        {
+            "before": ["<leader>", "y"],
+            "after": ["\"", "+", "y"]
+        },
+        {
+            "before": ["<leader>", "p"],
+            "after": ["\"", "+", "p"]
+        },
+    ],
+    "editor.guides.highlightActiveIndentation": false,
+    "editor.guides.indentation": false,
+    "editor.guides.highlightActiveBracketPair": false,
+    "editor.matchBrackets": "never",
+    "editor.minimap.enabled": false,
+    "editor.scrollbar.horizontal": "hidden",
+    "editor.scrollbar.vertical": "hidden",
+    "editor.scrollbar.verticalScrollbarSize": 0,
+    "editor.occurrencesHighlight": "off",
+    "editor.folding": false,
+    "editor.renderWhitespace": "trailing",
+    "workbench.editor.wrapTabs": true
+}
